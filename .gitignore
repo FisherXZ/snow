@@ -1,0 +1,14 @@
+# Cache
+__pycache__/
+.DS_Store
+
+# Large media files (>100MB, GitHub limit)
+*.mp4
+
+# Wiki guard derived state
+.ingest_cache.json
+.slug_registry.json
+
+# OS
+.Spotlight-V100
+.Trashes

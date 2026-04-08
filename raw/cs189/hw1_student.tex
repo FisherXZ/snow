@@ -1,0 +1,545 @@
+\documentclass[11pt]{article}
+\usepackage{hyperref}
+
+% ---------- Packages ----------
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{enumitem}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{hyperref}
+\usepackage{xcolor}   
+\usepackage{amsmath} 
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{environ}
+\usepackage{graphicx}
+
+% ---------- Page Geometry ----------
+\geometry{margin=1in}
+
+% ---------- Running Header / Footer ----------
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\textbf{CS 189/289A}}
+\rhead{Spring 2026}
+\cfoot{\thepage}
+
+% ---------- Helpful Macros ----------
+\newcommand{\RR}{\mathbb{R}}
+\newcommand{\EE}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\renewcommand{\vec}[1]{\mathbf{#1}}
+
+\begin{document}
+
+% ---------- Title Block ----------
+\begin{center}
+    {\huge\bfseries Homework 1}\\[4pt]
+    \textbf{Due : Friday, February 20 at 11 : 59 pm}\\
+\end{center}
+
+\vspace{0.5em}\hrule\vspace{1em}
+
+% ---------- Deliverables ----------
+\noindent\textbf{Deliverables.} Submit a single PDF of your write-up to Gradescope \emph{HW1 Write-Up}. 
+\\
+\\
+\noindent\textbf{Start each problem on a new page.}
+
+
+\vspace{0.5em}\hrule\vspace{0.75em}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Honor Code}
+
+\noindent\emph{Write and sign the following statement:}
+
+\begin{quote}\small
+“I certify that all solutions in this document are entirely my own and that I have
+not looked at anyone else’s solution. I have given credit to all external
+sources I consulted.”
+\end{quote}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Linear Algebra}
+
+\begin{enumerate}[label=\arabic*., resume]
+
+    \item \textbf{System of equations (3 points).}
+          Consider the linear system
+          \[
+             \begin{bmatrix}
+                 1 & 2 & 3\\
+                 2 & 0 & 6\\
+                 3 & 6 & 9
+             \end{bmatrix}
+             \begin{bmatrix}x\\ y\\ z\end{bmatrix}
+             \;=\;
+             \begin{bmatrix} 6 \\ 8 \\ 12 \end{bmatrix}.
+          \]
+          How many solutions does this system have?  Explain your reasoning.
+
+          Row-reduce the augmented matrix:
+          \[
+            \left[\begin{array}{ccc|c}
+              1 & 2 & 3 & 6\\
+              2 & 0 & 6 & 8\\
+              3 & 6 & 9 & 12
+            \end{array}\right]
+            \xrightarrow{R_2 - 2R_1,\; R_3 - 3R_1}
+            \left[\begin{array}{ccc|c}
+              1 & 2 & 3 & 6\\
+              0 & -4 & 0 & -4\\
+              0 & 0 & 0 & -6
+            \end{array}\right].
+          \]
+          The third row gives $0 = -6$, which is a contradiction, so the system has no solutions.
+
+          \newpage
+
+    \item \textbf{Asymptotic powers of $2\times2$ matrices (6 points).}
+For each matrix below, determine the behavior of 
+\[
+    \lim_{n\to\infty} M^{\,n}
+\]
+
+\textit{Hint: Use the eigen-decomposition $M = P D P^{-1}$, where $D = \{\lambda_1, \lambda_2, ...\}$ is a diagonal matrix of the eigenvalues. What would be the formula for $M^n$?}
+
+\begin{enumerate}[label=(\alph*)]
+    \item
+    $\displaystyle
+       M_1 \;=\;
+       \begin{bmatrix}
+           0 & 1\\
+           1 & 0
+       \end{bmatrix}.
+     $
+    The eigenvalues satisfy $\det(M_1 - \lambda I) = \lambda^2 - 1 = 0$, so $\lambda_1 = 1$ and $\lambda_2 = -1$. Since $(-1)^n$ oscillates between $-1$ and $1$, $D^n$ does not converge, so the limit does not exist.
+
+    \item
+    $\displaystyle
+       M_2 \;=\;
+       \begin{bmatrix}
+           2 & -5\\
+           1/2 & -7/6
+       \end{bmatrix}.
+     $
+
+    $\det(M_2 - \lambda I) = (2-\lambda)(-\tfrac{7}{6}-\lambda) + \tfrac{5}{2} = \lambda^2 - \tfrac{5}{6}\lambda + \tfrac{1}{6} = 0$. Multiplying by 6: $6\lambda^2 - 5\lambda + 1 = 0$, so $\lambda = \tfrac{1}{2}$ or $\lambda = \tfrac{1}{3}$. Both have $|\lambda_i| < 1$, so $\lambda_i^n \to 0$ and $\lim_{n\to\infty} M_2^n = \mathbf{0}$.
+
+    \item
+    $\displaystyle
+       M_3 \;=\;
+       \begin{bmatrix}
+           4 & -2\\
+           1 & 1
+       \end{bmatrix}.
+     $
+
+    $\det(M_3 - \lambda I) = (4-\lambda)(1-\lambda) + 2 = \lambda^2 - 5\lambda + 6 = 0$, so $\lambda = 2$ or $\lambda = 3$. Both have $|\lambda_i| > 1$, so $\lambda_i^n \to \infty$ and the limit diverges.
+
+\end{enumerate}
+\newpage
+
+
+    \item \textbf{Singular Value Decomposition (4 points).} Given the matrix
+    
+    $$A = 
+    \begin{bmatrix}
+      2 & -1 \\
+      2 & 2
+    \end{bmatrix}$$
+        
+    Find a unit vector $x$ ($\|x\|=1$) for which $\|Ax\|$ is maximized.
+    
+    \textit{Hint: Recall from \href{https://en.wikipedia.org/wiki/Singular_value_decomposition}{SVD} that $A = U \Sigma V^\top$, where $A$ maps each right singular vector (a column of $V$) to a left singular vector (a column of $U$), scaled by the corresponding singular value. For which right singular vector does this scaling make $\|Ax\|$ the largest?}
+
+    The unit vector $x$ that maximizes $\|Ax\|$ is the eigenvector of $A^\top A$ with the largest eigenvalue.
+
+    $A^\top A = \begin{bmatrix}2&2\\-1&2\end{bmatrix}\begin{bmatrix}2&-1\\2&2\end{bmatrix} = \begin{bmatrix}8&2\\2&5\end{bmatrix}$
+
+    Eigenvalues: $\det(A^\top A - \lambda I) = \lambda^2 - 13\lambda + 36 = (\lambda-9)(\lambda-4)=0$, so $\lambda_1=9$, $\lambda_2=4$.
+
+    Singular values: $\sigma_1=3$, $\sigma_2=2$.
+
+    Eigenvector for $\lambda=9$: $(A^\top A - 9I)x=0$ gives $\begin{bmatrix}-1&2\\2&-4\end{bmatrix}x=0$, so $x_1=2x_2$. The eigenvector is $(2,1)$, and normalizing gives
+    \[
+      x = \frac{1}{\sqrt{5}}\begin{bmatrix}2\\1\end{bmatrix}.
+    \]
+
+\newpage
+    \item\textbf{Image Flipping (6 points).}
+        \textit{This question is a warmup to problem 4 in the coding section.} 
+        Consider a tiny $3\times 3$ image represented by matrix $I$ and the same image flipped on the Y axis $I_{\text{flip}}$:
+        \[
+        I =
+        \begin{bmatrix}
+        x_1 & x_2 & x_3 \\
+        x_4 & x_5 & x_6 \\
+        x_7 & x_8 & x_9
+        \end{bmatrix},
+        \quad
+        I_{\text{flip}} =
+        \begin{bmatrix}
+        x_7 & x_8 & x_9 \\
+        x_4 & x_5 & x_6 \\
+        x_1 & x_2 & x_3
+        \end{bmatrix}.
+        \]
+        
+        \begin{enumerate}[label=(\alph*)]
+            \item What is the size of the transformation matrix $T$ that performs this flip? 
+            \textit{Hint: You can first convert $I$ to a $1\times 9$ vector, make transformation using matrix $T$, and then convert $I_{\text{flip}}$ back to a $3\times 3$ matrix.}
+
+            Flatten $I$ into a $1\times 9$ row vector $\vec{v} = [x_1,x_2,\dots,x_9]$. We need $\vec{v}\cdot T$ to produce $[x_7,x_8,x_9,x_4,x_5,x_6,x_1,x_2,x_3]$, which is also $1\times 9$. So $T$ must be $9\times 9$.
+
+            \item Construct $T$ and verify that $I\times T$ produces $I_{\text{flip}}$.
+
+            $T$ is a permutation matrix where each column has a single 1 indicating which input maps to that output position.
+
+            Output positions 1-3 need $x_7,x_8,x_9$ from input positions 7,8,9.\\
+            Output positions 4-6 need $x_4,x_5,x_6$ from input positions 4,5,6.\\
+            Output positions 7-9 need $x_1,x_2,x_3$ from input positions 1,2,3.
+
+            \[
+            T = \begin{bmatrix}
+            0&0&0&0&0&0&1&0&0\\
+            0&0&0&0&0&0&0&1&0\\
+            0&0&0&0&0&0&0&0&1\\
+            0&0&0&1&0&0&0&0&0\\
+            0&0&0&0&1&0&0&0&0\\
+            0&0&0&0&0&1&0&0&0\\
+            1&0&0&0&0&0&0&0&0\\
+            0&1&0&0&0&0&0&0&0\\
+            0&0&1&0&0&0&0&0&0
+            \end{bmatrix}
+            \]
+
+            We can verify: $\vec{v}\cdot T = [x_1,\dots,x_9]\cdot T = [x_7,x_8,x_9,x_4,x_5,x_6,x_1,x_2,x_3]$, which reshapes to $I_{\text{flip}}$.
+
+            \item Describe an algorithm for constructing the vertical-flip transformation matrix for any $N\times N$ matrix (either text explanation or pseudocode is acceptable). Show that $I\times T$ produces $I_{\text{flip}}$.
+
+            For an $N\times N$ image flattened to a $1\times N^2$ vector, start with an $N^2\times N^2$ zero matrix $T$. A vertical flip reverses row order, so element at row $r$, column $c$ maps to row $N-1-r$, column $c$. In the flattened vector, input index $r\cdot N + c$ maps to output index $(N-1-r)\cdot N + c$. For each such pair, set $T[i][j] = 1$.
+
+            \item Describe how you would modify this algorithm to do a \textit{horizontal} flip (along the X ais).
+
+            A horizontal flip reverses columns instead of rows. Element at row $r$, column $c$ maps to row $r$, column $N-1-c$. In the flattened vector, input index $r\cdot N + c$ maps to output index $r\cdot N + (N-1-c)$. Same algorithm, just a different mapping formula.
+            
+        \end{enumerate}
+    
+    
+\end{enumerate}
+\newpage
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Calculus}
+
+\begin{enumerate}[label=\arabic*., resume]
+
+    \item \textbf{Partial Derivatives (8 points). (First and second derivatives)}
+          \begin{enumerate}[label=(\alph*)]
+              \item For \(f(x_1, x_2) = x_1^3 + x_2^3 - 3x_1x_2\), find all the first and second order partial derivatives.
+
+              \[
+                \frac{\partial f}{\partial x_1} = 3x_1^2 - 3x_2, \qquad
+                \frac{\partial f}{\partial x_2} = 3x_2^2 - 3x_1
+              \]
+              \[
+                \frac{\partial^2 f}{\partial x_1^2} = 6x_1, \qquad
+                \frac{\partial^2 f}{\partial x_2^2} = 6x_2, \qquad
+                \frac{\partial^2 f}{\partial x_1 \partial x_2} = -3
+              \]
+
+              \item Let \( f(x, y) = 4x^2 + y^2 - 8xy + 4x + 6y - 10 \).
+
+                Find the critical points by solving
+                      \[
+                          \frac{\partial f}{\partial x} = 0 \quad \text{and} \quad \frac{\partial f}{\partial y} = 0
+                      \]
+                      simultaneously and determine which point(s) yield a minimum value.
+
+                \[
+                  \frac{\partial f}{\partial x} = 8x - 8y + 4 = 0 \implies x = y - \tfrac{1}{2}
+                \]
+                \[
+                  \frac{\partial f}{\partial y} = 2y - 8x + 6 = 0
+                \]
+                Substituting $x = y - \tfrac{1}{2}$: $2y - 8(y - \tfrac{1}{2}) + 6 = -6y + 10 = 0$, so $y = \tfrac{5}{3}$, $x = \tfrac{7}{6}$.
+
+                Critical point: $\left(\tfrac{7}{6},\, \tfrac{5}{3}\right)$.
+
+                Second derivative test: $f_{xx}=8$, $f_{yy}=2$, $f_{xy}=-8$.
+                \[
+                  H = f_{xx}\,f_{yy} - f_{xy}^2 = 16 - 64 = -48 < 0
+                \]
+                Since $H < 0$, this is a saddle point. There is no local minimum.
+
+              \item For \( f(x, y) = e^{xy} + x^2y \), compute:
+                    \begin{enumerate}[label=(\roman*)]
+                        \item \(\frac{\partial f}{\partial x}\) and \(\frac{\partial f}{\partial y}\)
+
+                                                \[
+                          \frac{\partial f}{\partial x} = ye^{xy} + 2xy, \qquad
+                          \frac{\partial f}{\partial y} = xe^{xy} + x^2
+                        \]
+
+                        \item \(\frac{\partial^2 f}{\partial x^2}\), \(\frac{\partial^2 f}{\partial y^2}\), and \(\frac{\partial^2 f}{\partial x \partial y}\)
+
+                        \[
+                          \frac{\partial^2 f}{\partial x^2} = y^2 e^{xy} + 2y, \qquad
+                          \frac{\partial^2 f}{\partial y^2} = x^2 e^{xy}
+                        \]
+                        \[
+                          \frac{\partial^2 f}{\partial x \partial y} = e^{xy} + xye^{xy} + 2x = (1+xy)e^{xy} + 2x
+                        \]
+
+                    \end{enumerate}
+              \item For \( f(x, y) = \ln(x^2 + y^2 + 1) \), compute:
+                    \begin{enumerate}[label=(\roman*)]
+                        \item \(\frac{\partial f}{\partial x}\) and \(\frac{\partial f}{\partial y}\)
+
+                        Let $S = x^2 + y^2 + 1$.
+                        \[
+                          \frac{\partial f}{\partial x} = \frac{2x}{S}, \qquad
+                          \frac{\partial f}{\partial y} = \frac{2y}{S}
+                        \]
+
+                        \item \(\frac{\partial^2 f}{\partial x^2}\), \(\frac{\partial^2 f}{\partial y^2}\), and \(\frac{\partial^2 f}{\partial x \partial y}\)
+
+                        Using the quotient rule:
+                        \[
+                          \frac{\partial^2 f}{\partial x^2} = \frac{2S - 4x^2}{S^2} = \frac{2(y^2 - x^2 + 1)}{S^2}
+                        \]
+                        \[
+                          \frac{\partial^2 f}{\partial y^2} = \frac{2S - 4y^2}{S^2} = \frac{2(x^2 - y^2 + 1)}{S^2}
+                        \]
+                        \[
+                          \frac{\partial^2 f}{\partial x \partial y} = \frac{-4xy}{S^2}
+                        \]
+
+                    \end{enumerate}
+          \end{enumerate}
+
+       
+    \newpage
+    
+        
+
+    \item \textbf{Recursive expression and derivatives (6 points).}
+          Suppose we have variables \(z_1, z_2, \dots, z_n\), \(w_1, \dots, w_{n-1}\), and \(b_1, \dots, b_{n-1} \in \mathbb{R}\), where
+          \[
+              z_n = w_{n-1}z_{n-1} + b_{n-1}.
+          \]
+          \begin{enumerate}[label=(\alph*)]
+              \item Compute \(\dfrac{dz_k}{dz_{k-1}}\) for \(k = 2, \dots, n\).
+
+              Since $z_k = w_{k-1}\,z_{k-1} + b_{k-1}$ is linear in $z_{k-1}$:
+              \[
+                \frac{dz_k}{dz_{k-1}} = w_{k-1}
+              \]
+
+              \item Compute \(\dfrac{dz_n}{dz_1}\).
+
+              By the chain rule along $z_1 \to z_2 \to \cdots \to z_n$:
+              \[
+                \frac{dz_n}{dz_1} = \frac{dz_n}{dz_{n-1}}\cdot\frac{dz_{n-1}}{dz_{n-2}}\cdots\frac{dz_2}{dz_1} = \prod_{k=1}^{n-1} w_k
+              \]
+
+              \item Compute \(\dfrac{dz_n}{db_1}\).
+           You may express your answers in terms of $z_1,...,z_n,w_1,...,w_{n-1},b_1,...,b_{n-1}$
+
+              $b_1$ only appears in $z_2 = w_1 z_1 + b_1$, so $\frac{dz_2}{db_1}=1$. Then chain forward:
+              \[
+                \frac{dz_n}{db_1} = \frac{dz_n}{dz_2}\cdot\frac{dz_2}{db_1} = \left(\prod_{k=2}^{n-1} w_k\right)\cdot 1 = \prod_{k=2}^{n-1} w_k
+              \]
+           
+          \end{enumerate}
+
+          
+
+\end{enumerate}
+\newpage
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section*{Probability}
+
+\begin{enumerate}[label=\arabic*., resume]
+
+    \item \textbf{Conditioned uniform difference (3 points).}
+          Let $X,Y\stackrel{\text{iid}}{\sim}\text{Unif}(-1,1)$. Compute
+          \[
+             \PP\!\bigl(|X-Y|\le 0.5 \,\bigl|\, X\,Y>0\bigr).
+          \]
+
+            \textit{Hint: Try drawing a 2D cartesian plane where the horizontal and vertical axes represent X and Y respectively and each range from -1 to 1. For which quadrants is it true that $XY > 0$? Within these quadrants, how can we visualize the region $|X-Y| < 0.5$?}
+
+            Visualize $(X,Y)$ as a uniform random point in the $2\times2$ square $[-1,1]^2$.
+
+            $XY>0$ corresponds to the top-right and bottom-left quadrants, each $1\times1$, so the total area is 2.
+
+            $|X-Y|\le0.5$ is the diagonal band between $Y=X-0.5$ and $Y=X+0.5$.
+
+            In the top-right quadrant, the full area is 1. The two corner triangles outside the band each have area $\tfrac{1}{2}(0.5)(0.5)=\tfrac{1}{8}$. So the band covers $1 - \tfrac{1}{8} - \tfrac{1}{8} = \tfrac{3}{4}$ of the quadrant.
+
+            By symmetry the bottom-left quadrant also contributes $\tfrac{3}{4}$.
+
+            \[
+                \PP(|X-Y|\le 0.5 \mid XY>0) = \frac{\tfrac{3}{4}+\tfrac{3}{4}}{2} = \frac{3}{4}
+            \]
+
+        
+    \newpage
+
+    \item \textbf{Nearest–neighbor arc length (4 points).}
+        Suppose you select $20$ i.i.d.\ points $X_1,\dots,X_{20}$ uniformly at random on the
+        circumference of the unit circle. 
+
+        \begin{enumerate}
+            \item Let D be the shortest arc distance from $X_1$ to the nearest of the other 19 points. Calculate $\mathbb{P}(D > t)$ where $0 \leq t \leq \frac{1}{2}$.
+
+            \textit{Hint: What does the event $\{D > t\}$ mean in terms of where the other 19 points can be located relative to $X_1$?}
+
+            Fix $X_1$. $D>t$ means all 19 other points lie outside the arc of length $2t$ centered on $X_1$. The circumference is 1, so each point independently avoids this arc with probability $1-2t$.
+            \[
+              \PP(D>t) = (1-2t)^{19}, \quad 0\le t\le \tfrac{1}{2}
+            \]
+
+            \item Find the expected arc length (in degrees)
+            between $X_1$ and the point nearest to it.
+
+            \textit{Hint: The} \href{https://en.wikipedia.org/wiki/Expected_value#Random_variables_with_density}{Wikipedia page on expected value of continuous variables} \textit{may be helpful here.}
+
+            Using the survival function formula $\EE[D]=\int_0^{1/2}\PP(D>t)\,dt$:
+            \[
+              \EE[D] = \int_0^{1/2}(1-2t)^{19}\,dt
+            \]
+            Substitute $u=1-2t$, $du=-2\,dt$:
+            \[
+              = \frac{1}{2}\int_0^1 u^{19}\,du = \frac{1}{2}\cdot\frac{1}{20} = \frac{1}{40}
+            \]
+            Converting to degrees: $\EE[D] = \tfrac{1}{40}\times 360^\circ = 9^\circ$.
+
+
+        \end{enumerate}
+    \newpage
+
+
+    \item \textbf{Cancer screening (3 points).}
+          A medical test has sensitivity $90\%$ and false–positive rate $3\%$:
+          \[
+          \PP(T=1\mid C=1)=0.9,\qquad \PP(T=1\mid C=0)=0.03.
+          \]
+          Suppose the disease prevalence is very low, $\PP(C=1)=0.001$. Compute the posterior probability of disease given a positive test:
+          \[
+          \PP(C=1\mid T=1).
+          \]
+
+          By Bayes' theorem:
+          \[
+            \PP(C=1\mid T=1) = \frac{\PP(T=1\mid C=1)\,\PP(C=1)}{\PP(T=1)}
+          \]
+          Total probability of a positive test:
+          \[
+            \PP(T=1) = 0.9\times 0.001 + 0.03\times 0.999 = 0.03087
+          \]
+          So:
+          \[
+            \PP(C=1\mid T=1) = \frac{0.0009}{0.03087} = \frac{10}{343} \approx 2.9\%
+          \]
+
+    \newpage
+
+    \item \textbf{Follower Counts (3 points).}
+        Suppose $420$ people are sitting uniformly at random around a circle, each with a
+        \emph{distinct} number of TikTok followers. What is the expected number of
+        people whose follower count is higher than both their immediate neighbors?
+
+        For any person, consider them and their two neighbors. All $3!=6$ orderings of their follower counts are equally likely, so the probability any given person is the max of the three is $\tfrac{1}{3}$.
+
+        By linearity of expectation:
+        \[
+          \EE[\text{number of local maxima}] = 420 \times \frac{1}{3} = 140
+        \]
+
+\end{enumerate}
+
+\newpage
+\section*{Coding}
+
+For every question labeled with \textbf{MANUAL} in the Coding part of this homework, please label and attach either your figures or your written answers below.
+
+\subsection*{1c: Visualizing Label Distribution}
+
+\begin{center}
+    \includegraphics[width=0.8\textwidth]{1c_label_distribution.png}
+\end{center}
+
+The dataset is perfectly balanced. Each of the 10 clothing categories contains exactly 6,000 samples.
+
+\newpage
+
+\subsection*{2c: Visualizing Clusters}
+
+\begin{center}
+    \includegraphics[width=0.7\textwidth]{2c_clusters.png}
+\end{center}
+
+The clustering produces 6 visually coherent groups. Cluster 0 is sandals, cluster 1 is jackets and pullovers, cluster 2 is trousers and dresses, cluster 3 is bags, cluster 4 is ankle boots and shoes, and cluster 5 is t-shirts and tops.
+
+\newpage
+
+\subsection*{4g: Matrix Multiply Questions}
+
+1. Yes, order matters. Matrix multiplication is not commutative, so rotating then shifting gives a different result than shifting then rotating.
+
+2. A transformation can be undone when its matrix is invertible. We would multiply by the inverse matrix $T^{-1}$ to recover the original image.
+
+3. Flips and rotations by 90/180/270 degrees can be undone without loss. Other angle rotations would lose information when pixels are rounded off the boundary due to nearest-neighbor rounding.
+
+4. Blurring cannot be undone. It averages neighboring pixels together, permanently destroying the individual pixel information.
+
+\newpage
+
+\subsection*{4j: Analysis of Augmentation Techniques}
+
+The best performing augmentation is blur. Blurring only slightly smooths the image so the model can still recognize the general features and shape of each item.
+
+The worst performing is combined transformations. These distorted pixels and blurred detail at the same time, making the output look very different from the training data. The model was trained on centered, upright images, so augmentations that change position and orientation significantly alter the pixel patterns the model learned to recognize.
+
+\newpage
+
+\subsection*{5c: MAE, MSE, and R-Squared}
+
+MAE is more robust to outliers since it treats all errors linearly. It is also directly interpretable since the value is in the same units as the target variable.
+
+MSE penalizes large errors more heavily due to squaring, which is useful when large deviations are particularly undesirable.
+
+$R^2$ measures the proportion of variance in the target variable that the model explains. It is scale-independent and always ranges from 0 to 1, making it easy to compare model performance across different datasets.
+
+\newpage
+
+\subsection*{6d: Analysis of Class Accuracies and Confusion Matrix}
+
+The model predicts Bag disproportionately often for every class. This is likely because bags look similar from many angles, so when images are rotated many items end up with pixel distributions resembling a bag.
+
+Classes that are more rotationally distinctive hold up better. Bag and Ankle boot do relatively well while Sneaker and Trouser perform much worse. This suggests that the test set images are rotated, causing orientation-sensitive classes to be misclassified.
+
+\newpage
+
+\subsection*{8d: Comparing Data Augmentation and Rotation Correction}
+
+The rotation-correction approach first uses a regression model to predict the rotation angle, which is already inaccurate, then a classifier predicts the class on the imperfectly un-rotated image. Any error in angle prediction propagates to the classifier so mistakes stack on top of each other.
+
+Data augmentation instead makes the classifier directly learn rotation-invariant features by including rotated examples during training. There is no intermediate step where errors can accumulate so the model handles rotated inputs more robustly.
+
+\end{document}

@@ -1,0 +1,467 @@
+All right. Hello, everybody. This is the lecture for the course on hippocampus. The hippocampus
+is a very famous structure in the brain located here in the human brain. As you can see here,
+running deep inside the neocortex from the dorsal region here down through the temporal
+lobe ventral region. The most prominent portion of it is down here in the temporal lobe, which
+you see in cross-section in the human here, here on the side, in the medial side of the temporal
+lobe. And you can see this down here in the schematic, too. If you look at the midline view
+of the brain, this is the corpus callosum in the middle. You're looking into the midline of one
+hemisphere. This is the temporal lobe down here. And the hippocampus would lie right here in the
+medial temporal lobe. In rats, the hippocampus has generally the same structure and other rodents
+as well. But the bulk of it, instead of being ventral, is up here dorsally. And so we see it
+here very prominently in cross-section dorsally. But it's a very important structure in all mammals.
+And the topic of the lecture today are the major functions of the hippocampus, particularly for
+spatial navigation. So the most important starting point, I think, for thinking about
+hippocampal function is where it lies relative to sensory hierarchies. And in general, the
+hippocampus is at the very top of many sensory hierarchies. This is the classic diagram of all
+of the areas and cortex in the cortical visual pathway from primary visual cortex V1 down here,
+up through V2, V4, up through the object location areas here in the primal cortex,
+and the ventral locations in the temporal lobe for object identification, like area IT. And all the
+way at the very top here is this structure, which is the hippocampus. And what this tells us from
+the anatomy is that the hippocampus receives very highly processed information from the visual
+stream. Now it turns out that that's true not just for vision, but also for other sensory modalities.
+So for example, high-level auditory pathways also in the temporal lobe project into the
+hippocampus. Information about touch and somatosensation from primal cortex comes into the
+hippocampus. Information from the olfactory system as well. In addition, information from the
+emotional system, for example, or from frontal cortex involved in movement and planning, all of
+these high-level features at the tops of these hierarchies come down through this relay here
+in a brain area called entorhinal cortex. And this is the main way station for information going
+into the hippocampus, vestibular input as well. Once information arrives in the hippocampus,
+it's processed in a variety of ways. And there's a very strong learning component there as well.
+And so what does this mean? It means that the hippocampus can use very high-level input from
+many different sensory modalities to learn through these learning mechanisms, multi-sensory
+representations of objects. That is the identity of a given object, not only from how it looks,
+but also from how it sounds or how it feels or from some association that I have with it that
+I learned before. So the hippocampus at the top of the hierarchy generates these multi-sensory
+representations. Now, it learns, it turns out, not just representations of objects or items,
+but it also learns about their relationships. And what do I mean about relationships? Well,
+for animals exploring a natural world, the most important relationships between objects and
+the environment are the spatial relationships, where they are literally located between themselves
+and within the environment and how that defines the spatial layout of the environment. And for
+these reasons, the two main jobs of the hippocampus are really learning about objects and events,
+and also learning and representing spatial relationships in the world. Now, in this lecture,
+we're going to talk about the spatial relationships in particular. So the topic here is hippocampus
+in space. And later in the course, you'll have a lecture on hippocampus and memory. So learning
+spatial relationships between objects turns out to be very important for animals. And one reason
+for this is if you think about navigation. Let's imagine that you have a class up on the top of
+campus and you've learned to walk in a familiar way from that class down to a section in Duenel
+Hall, and then later after section to go from Duenel Hall over to pick up a coffee over at the
+Free Speech Cafe. Once you learn the relationship between these goals and all of the landmarks
+along the way, if you represent this information in your mind literally as a map, then by knowing
+where everything is, you have the ability later to flexibly navigate in ways that don't just
+follow the path that you're familiar with, but integrate between those items, for example,
+to go directly from lecture to get a coffee rather than having to trace this route. So learning
+those special relationships and literally building up a map allows flexible and efficient
+navigation. And this idea for navigation in the world and actually in more abstract ways for
+linking together lots of different cognitive representations was really an idea developed
+here on the Berkeley campus many years ago by Edward Chase Tolman, who was a psychologist,
+who did behavioral experiments in rats. And from those experiments hypothesized that animals
+create these maps, which he called cognitive maps, and use them to navigate the environment and
+generally to navigate between ideas and concepts when thinking. So this was a great idea from
+psychology. Is that really the case? And it turns out this there's very strong evidence that this
+is exactly what the hippocampus does. So here's our wiring diagram again. The hippocampus, as I'll
+show you, you know, as we go through this lecture, learns spatial relationships between objects,
+and it learns the location of objects, that means. And it does this in several ways. First of all,
+it learns the multimodal sensory cues, that is the cues from multiple sensory modalities,
+that encode objects and landmarks. And it also learns to, and it creates a memory of spatial
+relationships between those landmarks, that is between prominent features in the environment.
+And this builds up a cognitive map of the environment in the animal's mind, when an
+environment is familiar. And then once the animal has this map in its mind, the animal is then able
+to use an internal estimate of its own position, is able to make an internal estimate of its own
+position as it navigates around the environment, based on integrated movement step by step by step
+through the environment. And this is a process called path integration. Okay, so that's the
+overall set of computational functions that the campus does. And now we'll go through some evidence
+that this really takes place and talk about how. So first a little bit about the circuits of the
+hippocampus. Information, as you saw, comes in from high-level cortex through a relay
+in entorhinal cortex into the hippocampus. The top shows some of the main structures within the
+hippocampus. Here's the entorhinal cortex over here. This is not properly part of the hippocampus,
+it's a separate area, but it provides input. Here are the main areas of the hippocampus itself.
+There's a region called the dentate gyrus, which will abbreviate DG. There's a region called CA3,
+and CA1, don't worry about what those stand for, but they're linked up in a circuit by which input
+arrives in the entorhinal cortex, actually in a particular layer, and from there is relayed
+through excitatory projections into the dentate gyrus, and from there to CA3, and from there to
+CA1. And CA1 is the main output of the hippocampus. The output pathway goes like this, back through
+the entorhinal cortex, now in a separate set of layers, and from there the information goes out
+back out to high-level cortex that now has access to the hippocampal computations. And so the projection
+goes from entorhinal cortex to dentate gyrus to CA3 to CA1, and then back out again. And I should
+say this circuit is very well studied. This circuit here between dentate gyrus, CA3, CA1,
+this is called the trisynaptic circuit. These synapses have very, very robust LTP and LTD,
+and this is very highly studied for its mechanisms in learning and memory.
+Part of those memory mechanisms are learning about spatial relationships.
+Okay, one reason that there's a lot of study of the hippocampus and how it functions is from a
+famous neurological patient whose name was patient HM. This was a patient studied by Brenda
+Milner for many years at the Montreal Neurological Institute. HM had very severe epilepsy, and when
+he was in his mid-20s he had a surgery to remove several different structures in the medial temporal
+lobe, that's where the hippocampus is, and so he had a bilateral, that means on both sides,
+medial temporal lobectomy to control epilepsy. That removed the hippocampus, this is the, whoops,
+the missing part there. And this surgery was actually very effective at controlling his
+epilepsy. However, it led to a number of very serious unintended consequences that had to do
+with memory and spatial navigation. So HM from that point of the surgery onward was very profoundly
+impaired in forming new long-term memories, you've probably heard about this, this is the most famous
+feature of this case. But in addition, HM was highly impaired in remembering object locations,
+and in particular he could not form mental maps of new environments, meaning he couldn't explain
+or visualize or write down the location of various objects within rooms that he had been
+walking through, for example. So he had no ability to form these spatial cognitive maps,
+and that's because these are the main functions of the hippocampus.
+So here's some evidence that the hippocampus actually represents spatial location, and these are
+from very famous discoveries in neuroscience, first made by John O'Keefe, who was a Scottish
+neurophysiologist back in the 1970s. O'Keefe was recording from neurons in hippocampus as rats
+wandered around a little square or circular enclosures, and he simply observed the firing
+rates of neurons as animals walked through those environments. Here's an example on top of the
+firing rate of one neuron as the animal walks through a square maze, we call it a maze, but it's
+just a box, 1.5 meters on each side. Here the black shows you the path that the animal took
+through each little loop through the environment over many, many, many minutes as the animal's
+exploring, and those little dots are where the cell actually spiked, and you can see
+the spikes occurred when the animal was in this particular location, and on the left is exactly
+that same data, but now shown as mean firing rate, which is basically the number of spikes
+measured, divided by the occupancy of the animal, spent in each pixel of the location, and so this
+particular cell fired only when the animal was in this location. Here's a different cell in
+hippocampus fired only in this location. Here's another cell in this location, and this, and this.
+These neurons are called place cells, and place cells are so named because the neuron fires in
+one particular location in the environment, which is called its place field. This is kind of like
+a receptive field, but it's a location within a physical environment where the cell spikes,
+that's its place field. Now it turns out that neurons have place fields not in just in square
+environments or in any particular environment, but no matter what environment the animal is
+exploring, a different subset of pyramidal cells in hippocampus will have place fields that represent
+those different locations. So for example, here is the spiking of a bunch of different neurons
+recorded in hippocampus as a different rat was running around a triangular track, this is the
+track here, the different colors are the spikes of different neurons, black are all the visited
+locations, and so you can see here's a cell that spiked when the animal was in this part of the maze,
+here's a cell that spiked in this part of the maze, here's a cell that spiked in this part of
+the maze, etc. Each of these cells has its own place field at a different location in the maze,
+and I would really recommend that you watch this YouTube video which kind of shows how one of these
+experiments is done, and you can get an idea for what this dynamic spiking is really like.
+Now, this place field activity is observed for pyramidal cells in basically all of those
+subregions of the hippocampus, denti gyrus, ca3, and ca1, those cells all have place fields.
+And if you record from enough cells, as the animals wander around an environment, you'll find
+that each cell has its own place field, actually not all of them are active in any given environment,
+only a subset are, but for the subset that are active, each of those cells has a place field
+in a distinct location, and so this is an example of place fields from what is this 35 cells that
+were recorded as the animal explored this environment, each of these cells has a place field in the
+different location. And therefore, together, the place fields of all the hippocampal pyramidal
+neurons, they tile the environment, they form a map of the environment. Now, importantly,
+this is not a topographic map. That means if you could look at the location in the hippocampus where
+each of these cells are, you would not find that the cells in the hippocampus are laid out in an
+orderly fashion that matches the location of their place fields. Instead, cells with different
+place fields are randomly mixed spatially within the hippocampus, so that it's not topographic,
+but nonetheless, there's still a specific region being encoded by each cell, and therefore,
+across the population of pyramidal cells in hippocampus, there's a unique population
+activity pattern for each location in the environment. If we think about this as a population
+activity vector, that means there's a unique vector for each location in the environment,
+and therefore, neural activity across the population encodes where the animal is in the
+environment at any one time. Here's an experiment that shows just that. This is an experiment
+done by Matt Wilson's lab at MIT many years ago now. He also recorded for many cells in the
+hippocampus as an animal was exploring around this roughly meter square field. Some of the cells,
+like up here, did not have place fields in this environment at all. Other ones have these funny
+responses where the cell is spiking everywhere within the environment. It turns out that those
+are inhibitory interneurons of the hippocampus. They're not pyramidal cells. Inhibitory interneurons
+don't have place fields, but the pyramidal cells do, and so here are a set of different
+pyramidal cells that are active in the environment, again, with place fields at all these different
+locations which tile the environment. Therefore, the relative firing rate, if you think about it
+across all the different place cells, the activity across all the cells is a population
+activity vector, and that means that the relative firing rate across all those cells, that is the
+vector, seems to encode the rat's position in the environment. If that's true, then we could set up
+a neural decoder that reads the spiking of all these cells, and if that decoder knows the location
+of the place field for each cell, then by the relative spiking across all the different cells,
+the decoder would know where the rat was. The Wilson lab set up a decoder just like that from
+this data, and so as the rat was actually walking on single paths, single tracks through the environment,
+the actual location of the rat here is shown in black during this one path through this one box,
+here they actually open a door and allow the animal to explore another box,
+and here the animal's back in the same box, but in each case black is the path walked,
+and red is their reconstruction of the animal's location just from observing the population
+activity vector across the neurons in the hippocampus, and you can see that in general
+the red is quite an accurate reconstruction of the black, and that shows that this set of cells,
+in this case just 80 neurons, was enough to accurately represent where the animal is in space.
+So as a result, we can conclude that population activity in the hippocampus forms a cognitive
+map, a cognitive map in exactly the way that Tolman meant, that the animal has some kind of
+internal representation of all of the locations in the environment, and the firing rate, the firing
+activity of cells in the hippocampus keeps track of where the animal is in that environment at any
+one time. Okay, so now let's turn to the question of how is it that a single place cell, single
+pyramidal cell in hippocampus synthesizes its place field. I made the argument at the beginning
+that place cells do not pay attention to just one type of sensory input, but they integrate
+information from a bunch of senses, and if you think about a rat wandering around an environment,
+there typically are many different types of cues around. For example, there may be some distal cues,
+like if this is a laboratory environment, distal cues about where a window is or a clock on the
+wall, there might be some sounds coming from one side of the environment, there might be
+smell on the floor from a previous little accident that the animal had, and these are all cues that
+allow the animal to recognize its location and know where it is. And it turns out that when
+visual cues are present, these cells in hippocampus rely prominently on visual cues to set their
+place fields. Here's a very, very old experiment that shows that this is a rat wandering in a
+round environment just like this one. Here, the color code is place selectivity where yellow is
+no spiking, and in this case, the bluer and blacker colors, the darker colors are more spiking,
+and so here's the place field of the cell. And in this case, they put a very prominent cue on
+one wall, it was actually a white cue card, which basically told the animal you're on this side of
+the environment. This particular cell had a place field located at this margin of the cue card.
+After they measured this activity, they then took the animal out, they rotated the cue card to this
+new location, so a 90 degree rotation, and then they put the animal back in to let it explore,
+and you can see that the cell still has a place field, but now the place field has rotated with
+the visual cue, it's still at the right hand corner of the visual cue, just like it was here,
+it follows the cue, and later when they rotate the cue card back, again, the place field follows.
+So when the major prominent cue is a visual one, the place fields track the cues, that is,
+the animal's learning vision. However, it's not as simple as those place cells just recognizing
+a visual scene, like the right hand edge of that cue, they're doing something more complicated,
+and we know this because even in a simple experiment like that one, whoops, in this case,
+in a square environment, here's a, whoops, sorry, here's a location of a place field of one cell
+as an animal wanders around all throughout a square environment, just like we talked about
+before, but think about the rat walking around, in some cases he might be walking in this direction
+of the environment facing what's up on your screen, in some cases he might be facing down,
+in some cases left, in some cases right, if he's facing those different directions,
+his visual system is getting a different view of the environment, if it was simply a visual
+scene, like recognition of one object that was driving place fields, then as the animal looked
+in those four different directions, up, right, down, and left, the visual scene is different,
+and therefore the response of this cell should be different. But that's not true,
+in this experiment from John O'Keefe, he showed that if we divide up all the paths taken while
+the animal explores the environment, which are shown here on average in the middle,
+and we divide them up into little segments of time when the animal was looking up,
+or right, or down, or left, the place cell is exactly the same in all those cases.
+So it's not as simple as one exact visual picture drives the response, it's something more abstract.
+And it turns out that place cells are driven by combinations of sensory cues,
+multiple types of visual cues that are synthesized into an overall gestalt of the scene,
+or a combination of visual and tactile and olfactory cues that occur at a particular location
+in the environment. Here's some more evidence for that. Here's the place field of a cell
+in a crazy eight-arm radial maze environment, that's why you have the shape. As the animal is
+exploring this familiar environment in the light, and this cell has a place field in this particular
+arm of the radial maze, and then after measuring this, this group turned off the lights. Now there
+is no visual input. They kept on recording from the cell, and what they found was that the place
+field was at exactly the same location, that is, the place field didn't move when there was no visual
+input. So this is a cell that somehow is synthesizing responses from more than just vision because
+place fields remain stable in the dark. Okay, here's another example. These are place fields of
+two cells in the hippocampus cell A and cell B in animals running in a simple circular environment,
+but these are animals that are rats that have been blind since birth. And in this case, as the
+animal wanders around, it literally can't see. However, it has a lot of other cues that it can use,
+and in particular, they put little textured landmark objects at different locations
+in this environment. And so as the animal wanders around, they can come into contact
+with, let's say, a smooth object and a medium object and a rough object, for example,
+likewise for different shaped objects. And so here is a place field that forms
+in the environment quite beautifully. It turns out to be located, you know, next to
+one of these objects. And it turns out to be relatively stable. It's not as perfectly stable
+as the visually driven place field. So it wanders a little bit here and a little bit here,
+but mostly it's actually a little bit here. And then they do a rotation experiment to try to
+confuse it. Here's an example from cell B, just another example of a place field that forms at
+a different location relative to these objects. And then when the objects in the environment
+are rotated, the place field then rotates with those objects. So this is to indicate
+that hippocampal cells can build place fields not just from visual input, but from other types
+of input, for example, tactile input here. And in general, these place cells are driven by
+combinations of multimodal sensory input. Okay. So how does the place, how do the place cells
+in hippocampus actually get this information? Remember, all of the information from these
+high order sensory pathways is being relayed through the entorhinal cortex on its way to
+hippocampus. And it turns out that the entorhinal cortex is a very important intermediate processing
+station to extract important information about natural environments or about physical environments
+from these stimuli in order to provide some input into the hippocampus that can help structure
+the spatial world. And the entorhinal cortex has several different components. There's a region
+of it called the medial entorhinal cortex, which sometimes I think will abbreviate MEC. And it
+turns out that this part contains cells that encode certain aspects of the environment, and in
+particular, the location of borders, the direction that the animal is looking or traveling in the
+environment, and also metric distance in the environment. And I'll explain what that means.
+And then there's another portion of the entorhinal cortex called the lateral entorhinal cortex,
+or LEC, that contains cells that encode the location of objects relative to the animal.
+And these, this information is the building block for these place field information, please
+place field responses in the hippocampus. So let me give you some evidence for that.
+Okay. So we're going to talk just about the medial entorhinal cortex, the MEC. And this
+is an area that represents, as I said, the direction that the animal is looking or traveling,
+the location of borders of the environment, and metric information in the form of cells called
+grid cells. So first let's look at some cells called border cells. I should say all of these
+three cell types, these are all just pyramidal cells in medial entorhinal cortex. They're actually
+all randomly intermixed, but they're parts of different circuits which are extracting these
+different features, and therefore they represent different features of an environment. So here's
+an example of some border cells. A rat is running in a square maze. Here is a cell that has a beautiful
+border field along one wall of the environment. Here's a cell that has it along a different wall
+and a different wall and another cell along that bottom wall. And across a whole bunch of
+different cells you can see that there are many different borders of the environment that are
+represented. So this would be a great cell class that could represent, hey, you're approaching
+a given familiar border of the environment. Here's a different class of cells. These are called
+head direction cells. And I'm sorry that this is out of focus here, but or blurry here, but this is
+a rat running around a circular environment. And here is that standard plot of firing rate of the
+cell as a function of the animal's spatial location within the circular environment. And you can see
+that there's no single field here. Instead there's this kind of fuzzy bumpy lots of locations make
+the cell fire. This cell is not really conveying information about a particular spatial location
+in the environment. And neither is this cell, which is another example. However, if we break down
+the animal's wandering paths in the environment into little segments where the animal happened to
+be looking in this direction or in this direction or in this direction, we can plot the firing rate
+as the animal looked or walked in those different directions. And that's what's shown here at the
+right. These are fit with these little ellipses, but zero firing rate is in the middle.
+Deviations from zero, so high radii are high firing rates. And the axis here in theta is
+the direction the animal is looking. So here's a cell that looked whenever the animal was gazing
+in this direction, but not in this direction or this direction or this direction. And here's a
+different cell that was firing whenever the animal happened to look pretty much straight up in the
+environment and not in the other directions. So these head direction cells, their firing occurs
+when the animal is looking or walking in a particular direction. What a great cell type to
+tell you what direction you're headed or about to head. Okay, so these are two of the major cell
+types. There's a third cell type, which is probably the most famous one. These are called grid cells.
+And these were discovered really by accident as a May Britt and Edward Moser who run a lab in Norway
+working in hippocampal physiology. As they recorded from neurons in the interrenal cortex,
+as rats walked around a classic circular maze. And what they found is that some of the cells,
+which they later named grid cells, have firing patterns that look like this. Again,
+the black are the paths that the animal took as it wandered around the environment. And each
+individual red dot is a spike in these clusters of red dots seem to occur at kind of regular
+locations. And at the bottom, they convert that into a firing rate map for this one cell. So this
+is one cell. But this cell does not have a place field. That is, it does not have just one location
+in the environment where it fires. Instead, it fires in these multiple fields, which are highly
+regularly spaced. In fact, they kind of look like they're arranged in a hexagon.
+Here's another experiment, recording grid cells in the interrenal cortex, in this case,
+four different grid cells. As the animal walked around a square enclosure, the graphs are made
+the same way. You can see these multiple foci, multiple locations where the cell seems to spike.
+And if you look at that in terms of firing rate, again, each cell has multiple fields. And again,
+they're laid out in this hexagon pattern that looks kind of like the cells of honeycomb, right?
+Now, what is it that these cells are doing? If we think about these positions of firing,
+the thing that they have in common is that they're all equidistant apart. And that's because they
+form the vertices of equilateral triangles. And that's what forms the hexagonal pattern.
+So what these cells end up encoding is the distance that an animal has walked. If an animal starts
+here and the cell is firing, and it happens to walk, let's say, in this direction, and it walks
+a certain amount of distance to get to this field, then that cell will start firing again.
+And that indicates that the rat has walked a certain distance. If the rat walked in a completely
+different direction, but the same distance, then again, the cell fires, or a completely
+different direction, again, the same distance, the cell fires again. So these cells measure
+what's called metric distance, that is literally the centimeters or meters walked,
+essentially counting steps of the rat, no matter which direction the animal moves in.
+Now, you might say this cell actually only responds to certain directions, just to six
+directions, that's true. But it turns out that there are other cells that have their grids
+rotationally offset at all possible different angles. And so actually, between the whole network,
+they measure the distance traveled, no matter what direction the animal was walking.
+Okay, so what does this mean? Together, if we think about these cell types
+in the medial entorhinal cortex, the head direction cells encode what direction an animal's moving,
+the grid cells encode how far it has moved, and the border cells encode whether it's come to the
+edge of the environment. Those three things together are everything that you need to represent
+how you move through a certain environment and whether you've hit the edge. Okay, and that's
+what the medial entorhinal cortex is thought to convey. Now, does it convey this just by looking
+out in the world and acutely noticing the exact location of all the features of the environment
+and encoding that? Or like if a campus which has a learning function, does the medial entorhinal
+cortex somehow learn those spatial relationships and then represent those relationships, even if it
+can't physically see or feel or hear those cues? And it turns out it's the latter. It can be shown
+experimentally that once an animal is familiar with a certain environment and you measure grid cell
+activity in the environment, or the other cell types as well, then these cells continue to function
+normally even when the lights are turned off. Here's an example of that. This entire plot here
+is one grid cell. Here's the animal walking around in the light. The cell is firing at these three
+locations, which are these three components of its grid field in that hexagonal packing,
+and then they turn out the lights and they allow the animal to continue to walk around.
+And as it does, the cell still has a grid field and the locations of it are still in exactly the
+same place. And so this is a very important finding. This indicates that once the animal
+has made a cognitive map of the environment that actually it doesn't need that external sensory
+input to track how it's moving around in the environment. If it doesn't need the external
+sensory input, what is it using? Okay, let's do a thought experiment. You wake up in the middle
+of the night. You need to get up and go to the bathroom. You can imagine, I think sitting right
+here, if you close your eyes, the act of getting up from your bed, taking a few steps, walking
+towards the bathroom, maybe turning around your dresser, avoiding the door, going in, all without
+that sense of vision, because you're imagining this. And so you have the ability to recall spatial
+relationships in the environment and to imagine walking through them. Well, here the animal's
+familiar with the environment and it's actually walking through them. And it has a major cue
+about where it's traveled, even though it can't see. Okay. And think about the cues that you get
+from actually walking yourself. Imagine that you've done this in the dark, right, in the room,
+not just imagine it, but really do it. How do you do that without bumping into things? Well,
+every step you take, your vestibular system, your ear canals, your inner ear, is giving you feedback
+about how you've moved. And your proprioceptive system about limb position, your stretch receptors
+about where your limbs are, these tell you about the steps that you've taken. And so from those
+internal cues, which we call self-motion cues, your vestibular sense and your proprioceptive sense,
+you have an idea of which direction you've been walking and how far. And the idea is that
+if you imagine yourself starting at a certain location, that these self-motion cues can be used
+as inputs to the system to drive activity changes in the grid cell network, to update grid cell
+activity, to create an estimate of where you currently are from integrating each of those
+steps and turns that you've taken. That process is called path integration. And I'm going to jump
+back a whole number of slides here. And I'm going to say that that path integration idea is what people
+think of when they think about these vestibular inputs to the entorhinal cortex, helping an
+animal to sense where it has been moving just by internal self-motion cues. And these can help
+drive the entorhinal cortex to update those representations. Okay, let's go back to where we
+were. Okay, so let's pause here for a second and think a little bit more precisely about path
+integration. Let's imagine that you start off at one location in an environment, let's say this is
+your bed where you get up in the middle of the night. And let's imagine that you're going to walk
+one step in this direction, and then a couple steps in this direction, and then you'll turn a
+couple more in this direction, you'll keep going that direction, etc. Each of these segments,
+we can think about as a vector. If you start off with at the beginning and follow one vector,
+and from there, take the next vector to its destination, and then the next to it, you follow
+the whole path, and you end up going from start to end, that's the full path walked in the overall
+environment. So that would be one way of knowing if you imagine where you were at the start, you'll
+know your new location relative to that at the end, this red vector, okay, by following all the
+vectors. But it's also the case that you could take each individual vector separately, this is
+literally redrawing vector one, this is literally redrawing vector two, etc. for all the vectors.
+And if you simply sum those vectors, you get exactly the same vector sum as the path that
+connects start to end here. And that's just saying that any path composed of discrete segments,
+after walking that, you will be at a position which is equivalent to the vector sum of all the
+individual components, right? So if this is what you're doing is you're walking around a real
+environment with all the various sensory cues that you could get, this is actually what's accessible
+to your self-motion system, your vestibular and proprioception system,
+you know at the beginning, you're walking in a certain direction for a certain number of steps,
+and then you know you turn by a certain amount and walk in that new direction for a certain
+number of steps. And then you turn more and you walk in that new direction for a certain number
+of steps. And if you just integrate all of those internal self-motion cues, you can have an estimate
+of where you end up. That's the idea of path integration. And that's what's thought to happen
+from those vestibular inputs to the medial entorhinal cortex. Okay, so I hope that this gives you an
+idea in overall hippocampal function for how all of those different types of sensory input,
+including self-motion cues, are finding their way first to medial entorhinal cortex,
+where they generate kind of an elementary components of signals for elementary components
+of navigation. And then from there into the hippocampus itself, where they create place fields,
+which explicitly represent the location of an animal in the environment.
+Now, is all that just true in rats? This has been studied for since 1971, so that's 55 years now
+in rats. This would be uninteresting, I think, if it were only in certain species. But in fact,
+the hippocampus is thought to perform this function in every mammal. And actually,
+they're hippocampus-related structures. They're not cortical, but they're equivalents in other
+species like birds and reptiles, which actually perform highly similar functions. And here's
+just a couple of examples of that. This is actually from work from Michael Yartsev's lab
+here at Berkeley. This is a recording device mounted on the head of a bat as it's flying in
+3D space around a room. These bats fly in three-dimensional trajectories through space.
+That's what all the gray lines are. And here they're recording from one neuron hippocampus.
+This is the spike waveform recorded. And these dots are all the spikes of that one cell.
+This is the firing rate map in 3D space. And here is kind of a volumetric representation of that.
+What is this? This is a 3D place field for a particular location in 3D space as the bat
+happens to fly through it. This is one cell. The bats have many, many cells in hippocampus.
+And again, their locations are tiling through that 3D spatial environment that they're familiar
+with. And therefore, the activity of the cells at any one instant is representing very precisely
+where the bat is in space. Actually, it represents where the bat thinks it is in space, right?
+Here's another thought. If one looks at other species, and here let's focus on a different
+small mammal, the vole, it turns out that hippocampal volume in a given species is often
+very nicely correlated with how much that species has to navigate in order to perform its normal
+daily routines for survival. And one example of that is shown here. We're going to consider
+two species, the meadow vole and the pine vole. These are very highly related species, closely
+related species, except they differ in that pine voles are monogamous, meaning that there are male,
+female pairs. Each pair finds a nest. Both the males and the females stay once they've bonded,
+very localized around that nest. That becomes their territory. In contrast, the meadow voles
+are polygamous, and that works because the females still nest. But after pairing, the males will
+wander around very large territories looking for other females to mate with. So in the meadow
+vole, the males have large territories that they have to learn to navigate through successfully,
+whereas the females have small territories. And in the pine vole, they both have small territories.
+Well, if you measure the volume of the hippocampus normalized to the overall volume of the brain
+for these two different species between males and females, you see that in the meadow vole,
+the males have a larger hippocampus than the females because they have a larger
+spatial environment that they need to learn to navigate over. Whereas in the pine voles,
+the males and females have essentially the same size hippocampus. So often even the simple volume
+of the hippocampus is related to the navigational load or requirements in that particular
+species. Now how about humans? It's actually been remarkably difficult to figure out whether humans
+have cells in the hippocampus that have place fields. And as you might imagine, it's of course
+not possible to record from the hippocampus of a human as they wander around some complicated
+environment. But what we can do very occasionally in people who have had depth electrodes implanted
+in order to track epilepsy prior to epilepsy surgery, we can have them play video games.
+And these video games can have spatial components. And so here is a video game that's a taxi driving
+game. There's a map of the world with certain stores and locations on different blocks. The person
+is seeing kind of a semi-realistic visual interpretation of this as they drive their car around
+and they're supposed to be driving on different routes. And you might imagine that if hippocampal
+cells and humans had place fields that you might find cells that fired only at specific
+locations in this environment. Now does that happen? It happens kind of. Okay, here's an example
+of a human cell, human hippocampal neuron, during this task performance. Here are those
+that three by three grid of blocks within the environment. Here's an example of some of the
+driving paths that were taken through it. And the color code within along this firing scale
+tells you the firing rate of the neuron. And here's a neuron that fires super strongly at one
+particular location in the virtual environment and much less at other locations in a way that's
+reminiscent of place cells. Now across multiple different studies like this, some studies find
+firing patterns like this, which I would call kind of place like, but maybe somewhat weak
+representations of space in the world. Other studies have failed to find place cells within
+the human hippocampus. So we presume that the human hippocampus acts like in other mammals.
+And we presume that the reason that patient HM lost his ability to form spatial cognitive maps
+was because the hippocampus is also processing space. But we really don't have direct evidence
+from humans that hippocampus contains place cells. Okay, so summary. Hypocampus across
+many species has pyramidal cells that represent spatial environments. They represent environments
+by being tuned for particular locations. The cells are called place cells. They're tuned to
+particular locations. And those locations are called each cells place field. Because
+different cells have different locations that they're tuned for, that means that activity
+across the pyramidal cell population, as a population activity vector, very precisely encodes
+location in the spatial environment. This is all within the hippocampus. Precursors to that place
+code are found in the prior processing stage, the medial entorhinal cortex, where one finds
+head direction cells, grid cells, and border cells. And these encodes code elements of calculating
+location. What was my heading? What distance have I traveled? Where are the location of borders?
+Place fields, it turns out, are constructed through learning, as you'll learn in the later
+lecture. And they're constructed to use many different types of sensory input, that is,
+multimodal sensory input, to infer location either from vision, or from audition, or from
+olfaction, or from any available cue, including self-motion cues. And because of that use of
+self-motion cues, the system has this remarkable ability to be able to track an animal's location
+as it wanders around through a familiar environment by integrating the path from each individual
+segment the animal has walked from those internal self-motion cues. And this path integration
+function is thought to be how we generate our internal sense, even with eyes closed, of how we
+walk around through familiar environments. So there you go. You will hear hear more about
+learning functions of the hippocampus in a later lecture.

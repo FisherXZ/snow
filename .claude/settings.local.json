@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(textutil:*)",
+      "Bash(pdftotext:*)",
+      "Bash(pip3 install:*)",
+      "Bash(grep -E \"\\\\.\\(txt|srt|vtt\\)$\")",
+      "Bash(python3 -m whisper \"/Users/fisher/Documents/GitHub2026/school/raw/neu/03_18 Video Recording Hippocampus and Space.mp4\" --model small --output_format txt --output_dir \"/Users/fisher/Documents/GitHub2026/school/raw/neu/\")",
+      "Bash(brew list:*)",
+      "Bash(pip3.13 install:*)",
+      "Bash(python3.13:*)",
+      "Bash(python3 wiki_guard.py:*)",
+      "WebSearch",
+      "WebFetch(domain:techcrunch.com)",
+      "WebFetch(domain:www.analyticsvidhya.com)",
+      "Bash(gh repo:*)",
+      "Bash(gh api:*)",
+      "Bash(open -a \"Obsidian\" /Users/fisher/Documents/GitHub2026/synaptik-berkeley/wiki)",
+      "Skill(office-hours)",
+      "Skill(office-hours:*)",
+      "Bash(git status:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git -C /Users/fisher/Documents log --oneline -3 feat/wiki-guardrails -- GitHub2026/school/)",
+      "Bash(git -C /Users/fisher/Documents log --oneline feat/wiki-guardrails -- GitHub2026/school/)",
+      "Bash(git -C /Users/fisher/Documents log --oneline main -- GitHub2026/school/)",
+      "Bash(git -C /Users/fisher/Documents reset --soft HEAD~1)",
+      "Bash(git -C /Users/fisher/Documents reset HEAD -- GitHub2026/school/)",
+      "Bash(git init:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "FILE=$(echo \"$TOOL_INPUT\" | grep -oE 'wiki/[^\"]*.md' | head -1); if [ -n \"$FILE\" ] && [ -f wiki_guard.py ]; then python3 wiki_guard.py validate \"$FILE\" 2>/dev/null || true; fi",
+            "statusMessage": "Validating wiki page"
+          }
+        ]
+      }
+    ]
+  }
+}
